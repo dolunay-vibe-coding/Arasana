@@ -625,6 +625,28 @@ body.searched .search-shell{margin-top:28px;}
   color:#f5c8d0;
 }
 
+/* PRODUCT HUNT BADGE */
+
+.product-hunt-badge{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:999;
+  display:block;
+  width:250px;
+  max-width:calc(100vw - 24px);
+  line-height:0;
+  border-radius:6px;
+  overflow:hidden;
+  box-shadow:0 8px 28px rgba(0,0,0,.32);
+}
+
+.product-hunt-badge img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
 @media(max-width:480px){
   .logo-img{height:120px;width:120px;}
   body.searched .logo-img{height:78px;width:78px;}
@@ -651,6 +673,12 @@ body.searched .search-shell{margin-top:28px;}
   .search-box input{font-size:15px;}
   .search-btn{padding:9px 15px;}
   .answer-card-inner{padding:19px;}
+
+  .product-hunt-badge{
+    right:12px;
+    bottom:12px;
+    width:210px;
+  }
 }
 </style>
 </head>
@@ -692,6 +720,22 @@ body.searched .search-shell{margin-top:28px;}
   <div id="answerArea"></div>
   <div id="listArea"></div>
 </div>
+
+<!-- PRODUCT HUNT BADGE -->
+<a
+  class="product-hunt-badge"
+  href="https://www.producthunt.com/products/arasana?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-arasana"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Arasana on Product Hunt"
+>
+  <img
+    src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1342236&amp;theme=dark&amp;t=1796400824890"
+    alt="Arasana - the real answer, no unnecessary noise | Product Hunt"
+    width="250"
+    height="54"
+  >
+</a>
 
 <div class="footer-note">
   ARASANA · deneysel bir arama motoru projesi
